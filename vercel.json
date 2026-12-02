@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "https://claude.ai/artifact/UPf2irDT4KN114wHSXDi36"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "https://claude.ai/$1"
+    }
+  ]
+}
